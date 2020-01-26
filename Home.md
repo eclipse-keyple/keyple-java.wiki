@@ -11,6 +11,6 @@ Artifacts : keyple-java-core, keyple-java-calypso, keyple-java-plugin-stub, keyp
 * upload them to oss.sonatype.org staging repository. Promote artifacts as release.
 * upload them to download.eclipse.com
 * upload them to github release
-* create a merge a branch **init_new_version** into **develop**:
+* create and merge a branch **init_new_version** into **develop**:
 * * increment artifacts version
 * * make keyple-java-example point to "+"
