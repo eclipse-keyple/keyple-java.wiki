@@ -6,7 +6,7 @@ Artifacts : keyple-java-core, keyple-java-calypso, keyple-java-plugin-stub, keyp
 * * edit readme.md 
 * * edit release note
 * * set release flag to true
-* tag source code with tag : "X.Y.Z"
+* * tag source code with tag : "X.Y.Z"
 * merge **develop** into **master**
 * generate artifacts with release version "X.Y.Z"
 * upload them to oss.sonatype.org staging repository. Promote artifacts as release.
