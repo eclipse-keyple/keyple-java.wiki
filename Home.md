@@ -1,12 +1,12 @@
 # Release process 
 
 Artifacts : keyple-java-core, keyple-java-calypso, keyple-java-plugin-stub, keyple-java-plugin-pcsc, keyple-java-plugin-remotese
-* merge a PR from branch "release_X.Y.Z":
+* create and merge a branch "release_X.Y.Z" into develop:
 * * make keyple-java-example point to version "X.Y.Z"
 * * edit readme.md 
 * * edit release note
 * tag source code with tag : "X.Y.Z"
-* merge into master
+* merge develop into master
 * generate artifacts with release version "X.Y.Z"
 * upload them to oss.sonatype.org staging repository. Promote artifacts as release.
 * upload them to download.eclipse.com
