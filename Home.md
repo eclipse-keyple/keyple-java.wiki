@@ -13,3 +13,4 @@ Artifacts : keyple-java-core, keyple-java-calypso, keyple-java-plugin-stub, keyp
 * upload them to github release
 * create a merge a branch "init_new_version":
 ** increment artifacts version
+** make keyple-java-example point to "+"
