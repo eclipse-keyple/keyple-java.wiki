@@ -5,6 +5,7 @@ Artifacts : keyple-java-core, keyple-java-calypso, keyple-java-plugin-stub, keyp
 * * make keyple-java-example, android examples apk point to version "X.Y.Z"
 * * edit readme.md 
 * * edit release note
+* * set release flag to true
 * tag source code with tag : "X.Y.Z"
 * merge **develop** into **master**
 * generate artifacts with release version "X.Y.Z"
