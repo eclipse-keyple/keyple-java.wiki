@@ -15,3 +15,4 @@ Artifacts : keyple-java-core, keyple-java-calypso, keyple-java-plugin-stub, keyp
 * create and merge a branch **init_new_version** into **develop**:
 * * increment artifacts version
 * * make keyple-java-example point to "+"
+* * set release flag to false
