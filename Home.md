@@ -1,6 +1,7 @@
 # Release process 
 
-Artifacts : keyple-java-core, keyple-java-calypso, keyple-java-plugin-stub, keyple-java-plugin-pcsc, keyple-java-plugin-remotese
+Artifacts : keyple-java-core, keyple-java-calypso, keyple-java-plugin-stub, keyple-java-plugin-pcsc, keyple-java-plugin-remotese, keyple-android-plugin-nfc, keyple-android-plugin-omapi 
+
 * create and merge a branch **release_X.Y.Z** into **develop**:
 * * make keyple-java-example, android examples apk point to version "X.Y.Z"
 * * edit readme.md 
