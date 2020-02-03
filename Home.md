@@ -1,7 +1,7 @@
 # Logging policy
 * ERROR: critical, non-expected behaviour
 * WARN: non-critical, non-expected behaviour
-* INFO: setup, important steps
+* INFO: keyple, reader configuration, important steps in execution
 * **DEBUG: only APDU exchanges with PO**
 * TRACE: all other trace needs
 
